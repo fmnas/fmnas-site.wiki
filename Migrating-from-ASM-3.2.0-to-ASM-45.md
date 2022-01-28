@@ -93,8 +93,6 @@ nano /usr/lib/sheltermanager3/sitedefs.py
 sudo service sheltermanager3 restart
 ```
 
-## Updating to ASM 41 (1/31/19)
-
 ## Updating to ASM 42 (6/3/19)
 
 ```shell
