@@ -1,5 +1,7 @@
 Check logs with `journalctl -u sheltermanager3 -b`
 
+After each step, log into ASM to update the database.
+
 ## Installing ASM 3.2.0 (2/27/13)
 ```shell
 sudo apt install menu python2 python-pil python-pip python-minimal python-mysqldb mariadb-server
