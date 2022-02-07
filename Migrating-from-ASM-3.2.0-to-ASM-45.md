@@ -51,6 +51,8 @@ sudo service sheltermanager3 start
 Note that with this version you have to go to /login to login, otherwise you get an exception.
 
 ## Updating to ASM 35 (12/8/14)
+At this step, I ran into a MySQL error after the update on the live server but not locally. I'm not sure what the difference in the environments was; I got around this by dumping the ASM 3.3.0 db from the server, running the above steps on a fresh local Debian install, upgrading it to ASM 35, dumping the resulting database, and uploading the ASM 35 db to the server.
+
 ```shell
 sudo service sheltermanager3 stop
 sudo dpkg -i --ignore-depends=python-webpy --ignore-depends=python-imaging sheltermanager3_35_all.deb
@@ -127,8 +129,10 @@ sudo service apache2 restart
 ```
 
 ## Updating to ASM 44 (4/8/21)
+```shell
 sudo apt install sheltermanager3
 sudo sed -E -i 's_/asm3/?_/_' /etc/apache2/sites-available/asm3.conf
 sudo nano /etc/asm3.conf # for real this time
 sudo systemctl daemon-reload
 sudo service apache2 restart
+```
