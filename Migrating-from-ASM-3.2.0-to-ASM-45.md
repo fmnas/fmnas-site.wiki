@@ -115,7 +115,7 @@ sudo service sheltermanager3 restart
 ```shell
 sudo service sheltermanager3 stop
 sudo apt --fix-broken install
-sudo apt install sheltermanager3_43_all.deb
+sudo apt install ./sheltermanager3_43_all.deb
 sudo apt install apache2 libapache2-mod-wsgi-py3
 cat <<EOF | sudo tee /etc/apache2/sites-available/asm3.conf
 WSGIScriptAlias / /usr/lib/sheltermanager3/code.py/
